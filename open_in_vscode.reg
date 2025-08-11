@@ -1,0 +1,21 @@
+Windows Registry Editor Version 5.00
+; Abrir archivos
+[HKEY_CLASSES_ROOT\*\shell\Open with VS Code]
+@="Editar en Visual Studio &Code"
+"Icon"="C:\\Users\\HP\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe,0"
+[HKEY_CLASSES_ROOT\*\shell\Open with VS Code\command]
+@="\"C:\\Users\\HP\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe\" \"%1\""
+
+; carpeta
+[HKEY_CLASSES_ROOT\Directory\shell\vscode]
+@="Abrir carpeta como proye&cto de Visual Studio Code"
+"Icon"="\"C:\\Users\\HP\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe\",0"
+[HKEY_CLASSES_ROOT\Directory\shell\vscode\command]
+@="\"C:\\Users\\HP\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe\" \"%1\""
+
+; Dentro de una carpeta
+[HKEY_CLASSES_ROOT\Directory\Background\shell\vscode]
+@="Abrir como proye&cto de Visual Studio Code"
+"Icon"="\"C:\\Users\\HP\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe\",0"
+[HKEY_CLASSES_ROOT\Directory\Background\shell\vscode\command]
+@="\"C:\\Users\\HP\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe\" \"%V\""
